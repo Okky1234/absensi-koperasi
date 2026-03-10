@@ -1,0 +1,8 @@
+{
+  "name": "Absensi Koperasi",
+  "description": "Sistem absensi koperasi modern dengan fitur verifikasi foto diri dan pencatatan lokasi real-time.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
